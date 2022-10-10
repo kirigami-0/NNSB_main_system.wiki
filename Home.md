@@ -6,7 +6,7 @@
 
 ## 必要なもの
 * [MCコマンド](https://minecraftjapan.miraheze.org/wiki/コマンド)
-* テクストエディタ [VSCode](https://azure.microsoft.com/ja-jp/products/visual-studio-code/) OR [Vim](https://forest.watch.impress.co.jp/library/software/vim/)
+* テキストエディタ [VSCode](https://azure.microsoft.com/ja-jp/products/visual-studio-code/) OR [Vim](https://forest.watch.impress.co.jp/library/software/vim/)
 * [git](https://git-scm.com/downloads)
 * [githubアカウント](https://github.co.jp)
 
