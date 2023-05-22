@@ -113,9 +113,9 @@
     開発者・二次創作書向け情報
   </summary>
 
-  - [環境構築手順]({{NNSB}}/環境構築)
-  - [開発手順]({{NNSB}}/開発手順)
-  - [Git資料]({{NNSB}}/gitに関する資料)
+  - [環境構築手順]({{NNSB}}環境構築)
+  - [開発手順]({{NNSB}}開発手順)
+  - [Git資料]({{NNSB}}gitに関する資料)
 </details>
 
 [NNSB]: https://github.com/kirigami-0/NNSB_main_system/wiki/
