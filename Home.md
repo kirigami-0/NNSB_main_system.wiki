@@ -116,6 +116,5 @@
   - [環境構築手順](https://github.com/kirigami-0/NNSB_main_system/wiki/環境構築)
   - [開発手順](https://github.com/kirigami-0/NNSB_main_system/wiki/開発手順)
   - [Git資料](https://github.com/kirigami-0/NNSB_main_system/wiki/gitに関する資料)
+  - [各種命名規則](https://github.com/kirigami-0/NNSB_main_system/wiki/命名規則)
 </details>
-
-[NNSB]: https://github.com/kirigami-0/NNSB_main_system/wiki/
