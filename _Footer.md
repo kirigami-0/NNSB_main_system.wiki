@@ -1,2 +1,2 @@
-### [公式Discord](https://null)
-### [公式攻略サイト](https://notNULL)
+<!-- ### [公式Discord](https://null)
+### [公式攻略サイト](https://notNULL) -->
